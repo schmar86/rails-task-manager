@@ -1,0 +1,15 @@
+<h1 class="text-center"> Your task info </h1>
+
+<h2 class="text-center"><%= @task.title %></h2>
+  <p class="text-center">
+<h4 class="text-center">Details</h4>
+  <p class="text-center"><%= @task.details %></p>
+<h4 class="text-center">Completed?</h4>
+    <p class="text-center"><%= check_box("tag", tag.id, {checked: @task.completed}) %></p>
+
+<p class="text-center"><%= link_to "Edit this task", edit_task_path(@task) %></p>
+<p class="text-center"><%= link_to "Delete this task", task_path(@task), data: {turbo_method: :delete, turbo_confirm: "Are you sure?"} %></p>
+
+<p class="text-center"><%= link_to "Back to tasks", tasks_path(@task) %></p>
+
+</p>
